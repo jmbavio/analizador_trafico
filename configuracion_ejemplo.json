@@ -1,0 +1,79 @@
+{
+  "_comentario": "Configuración para análisis de tráfico - Esquina Sanz y Ordoqui, Mar del Plata",
+  "ubicacion": {
+    "nombre": "Sanz y Ordoqui",
+    "ciudad": "Mar del Plata",
+    "provincia": "Buenos Aires",
+    "pais": "Argentina",
+    "coordenadas": {
+      "lat": -38.0175,
+      "lng": -57.6000
+    }
+  },
+  "lineas_referencia": {
+    "_comentario": "Coordenadas en píxeles [x, y]. Ajustar según resolución del video",
+    "linea_inicio": [
+      [100, 300],
+      [500, 300]
+    ],
+    "linea_fin": [
+      [100, 400],
+      [500, 400]
+    ],
+    "distancia_metros": 10.0,
+    "_nota_distancia": "Distancia REAL en metros entre las dos líneas (medir en terreno)"
+  },
+  "deteccion": {
+    "umbral_confianza": 0.5,
+    "clases_detectar": [
+      "car",
+      "truck",
+      "bus",
+      "motorcycle"
+    ],
+    "_clases_disponibles": "car, truck, bus, motorcycle, bicycle, person",
+    "modelo_yolo": "yolov8n.pt",
+    "_modelos_disponibles": "yolov8n.pt (rápido), yolov8s.pt (balance), yolov8m.pt (preciso)"
+  },
+  "velocidad": {
+    "velocidad_maxima": 60,
+    "_comentario": "Límite de velocidad en km/h para detectar excesos",
+    "unidad": "km/h"
+  },
+  "procesamiento": {
+    "skip_frames": 2,
+    "_skip_frames": "Procesar 1 de cada N frames (2 = procesar cada 2do frame)",
+    "frames_perdidos_max": 5,
+    "_frames_perdidos": "Frames antes de considerar que un vehículo salió del frame",
+    "distancia_max_tracking": 80,
+    "_distancia_max": "Distancia máxima en píxeles para mantener tracking"
+  },
+  "salida": {
+    "guardar_video": true,
+    "mostrar_preview": false,
+    "formatos_exportar": [
+      "csv",
+      "excel",
+      "json"
+    ],
+    "directorio_salida": "./resultados/"
+  },
+  "video": {
+    "fps_procesamiento": null,
+    "_fps": "null = usar FPS original del video",
+    "resolucion_procesamiento": null,
+    "_resolucion": "null = usar resolución original [ancho, alto]"
+  },
+  "calibracion": {
+    "_instrucciones": [
+      "1. Medir la distancia REAL en metros entre las dos líneas de referencia",
+      "2. Colocar las líneas perpendiculares al flujo de tráfico",
+      "3. Ajustar coordenadas según la resolución del video",
+      "4. Verificar con un vehículo de velocidad conocida",
+      "5. Ajustar distancia_metros si las velocidades no coinciden"
+    ],
+    "fecha_calibracion": "2025-02-01",
+    "calibrado_por": "Operador",
+    "precision_estimada": "±5%"
+  }
+}

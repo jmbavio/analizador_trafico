@@ -1,0 +1,33 @@
+# Sistema de Análisis de Tráfico Vehicular
+# Esquina Sanz y Ordoqui - Mar del Plata, Argentina
+
+# === Core Dependencies ===
+streamlit>=1.28.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# === Detección de Objetos ===
+ultralytics>=8.0.200
+torch>=2.0.0
+torchvision>=0.15.0
+
+# === Visualización ===
+plotly>=5.15.0
+matplotlib>=3.7.0
+
+# === Exportación de Datos ===
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# === Utilidades ===
+tqdm>=4.65.0
+Pillow>=10.0.0
+
+# === Opcional: Para cámaras IP ===
+# m3u8>=3.5.0  # Para streams HLS
+# requests>=2.31.0  # Para APIs de cámaras
+
+# === Desarrollo ===
+# pytest>=7.4.0  # Para tests
+# black>=23.0.0  # Formateo de código

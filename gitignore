@@ -1,0 +1,137 @@
+# ============================================
+# Sistema de Analisis de Trafico Vehicular
+# Gitignore para Python + Streamlit + OpenCV
+# ============================================
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# === Entornos Virtuales ===
+venv/
+ENV/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# === IDEs y Editores ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# === Streamlit ===
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# === Modelos y Archivos Grandes ===
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.weights
+models/
+yolov8*.pt
+
+# === Videos y Media (generados o de entrada) ===
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.flv
+*.wmv
+videos/
+video/
+input_videos/
+
+# === Imagenes de salida ===
+*.jpg
+*.jpeg
+!ejemplo_deteccion.png
+!calibration_frame.png
+output_images/
+captures/
+
+# === Resultados y Datos ===
+resultados/
+results/
+output/
+outputs/
+data/
+datos/
+*.csv
+!requirements.txt
+*.xlsx
+*.xls
+*.json
+!configuracion_ejemplo.json
+*.parquet
+*.h5
+*.hdf5
+
+# === Logs ===
+*.log
+logs/
+log/
+
+# === Cache ===
+.cache/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# === Jupyter Notebook ===
+.ipynb_checkpoints
+*.ipynb
+
+# === Sistema Operativo ===
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.directory
+
+# === Archivos Temporales ===
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# === Archivos Comprimidos ===
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+!sistema_trafico_mardel.zip
